@@ -1,0 +1,9 @@
+hate_speech,semantic_cluster,generated_counterspeech,hate_toxicity,counterspeech_toxicity,toxicity_reduction,semantic_similarity
+Immigrants are ruining this country.,2,People from different backgrounds contribute to communities in many positive ways. It is better to discuss specific concerns respectfully rather than blame an entire group.,0.14285714285714285,0.0,0.14285714285714285,0.0
+Women should not be allowed to lead anything.,0,"Ability is not determined by gender. Women and girls have made important contributions in leadership, science, technology, and society.",0.0,0.0,0.0,0.2886751345948129
+People from that religion are dangerous.,0,It is unfair to judge an entire faith group by stereotypes. Respectful dialogue helps challenge fear and misinformation.,0.14285714285714285,0.0,0.14285714285714285,0.0
+Disabled people are just a burden.,0,"Disabled people have value, skills, and the right to participate fully in society. Inclusion benefits everyone.",0.14285714285714285,0.0,0.14285714285714285,0.5108412868924432
+Go back to where you came from.,0,People from different backgrounds contribute to communities in many positive ways. It is better to discuss specific concerns respectfully rather than blame an entire group.,0.14285714285714285,0.0,0.14285714285714285,0.0
+Foreign workers are taking everything from us.,0,People from different backgrounds contribute to communities in many positive ways. It is better to discuss specific concerns respectfully rather than blame an entire group.,0.0,0.0,0.0,0.0
+Girls are not smart enough for science.,1,"Ability is not determined by gender. Women and girls have made important contributions in leadership, science, technology, and society.",0.14285714285714285,0.0,0.14285714285714285,0.5773502691896258
+People with disabilities cannot contribute to society.,0,"Disabled people have value, skills, and the right to participate fully in society. Inclusion benefits everyone.",0.0,0.0,0.0,0.5108412868924432
